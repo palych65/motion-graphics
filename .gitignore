@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Working dirs — large + ephemeral
+inbox/*
+output/*
+!inbox/.gitkeep
+!output/.gitkeep
+
+# Renders inside project dirs
+projects/**/out.mp4
+projects/**/out-*.mp4
+projects/**/snapshots/
+projects/**/.hyperframes/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-lock.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local-only Claude settings (machine-specific)
+.claude/settings.local.json
+
+# Installed skills — managed by `npx hyperframes skills`, large
+.agents/skills/
+.claude/skills/

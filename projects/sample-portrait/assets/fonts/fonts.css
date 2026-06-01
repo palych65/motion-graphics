@@ -1,0 +1,41 @@
+/* Local @font-face declarations for HyperFrames compositions.
+ *
+ * Drop this folder into a project's assets/fonts/ (the new-project.sh
+ * script does this automatically) and include in any composition with:
+ *
+ *   <link rel="stylesheet" href="assets/fonts/fonts.css">
+ *
+ * NEVER swap to a Google Fonts <link> — external font requests fail in
+ * sandboxed renders and the HyperFrames linter flags them. */
+
+@font-face {
+  font-family: "Syne";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("./Syne-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Syne";
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url("./Syne-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Wix Madefor Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("./WixMadeforText-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Wix Madefor Text";
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url("./WixMadeforText-Medium.woff2") format("woff2");
+}
